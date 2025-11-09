@@ -1,0 +1,25 @@
+{
+  "name": "patrix",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile-sass": "sass --watch scss:assets/css"
+  },
+  "keywords": [
+    "boostrap",
+    "webdevelopment",
+    "sass",
+    "learnwebdevelopment"
+  ],
+  "author": "Sajid Ahmed Kasmani",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.6.0",
+    "autoprefixer": "^10.4.20",
+    "bootstrap": "^5.3.3",
+    "cli": "^1.0.1",
+    "postcss": "^8.4.47",
+    "sass": "^1.79.4"
+  }
+}
